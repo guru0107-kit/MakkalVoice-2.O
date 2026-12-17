@@ -1,0 +1,9 @@
+{
+  "full_name": "AI4Bharat/IndicLID",
+  "description": "Language Identification for Indian languages",
+  "license": null,
+  "default_branch": "master",
+  "stargazers_count": 40,
+  "html_url": "https://github.com/AI4Bharat/IndicLID",
+  "note": "Model weights and full benchmarks are hosted externally (see README.md); not downloaded in full to avoid multi-GB downloads."
+}

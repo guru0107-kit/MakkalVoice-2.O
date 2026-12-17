@@ -1,0 +1,78 @@
+{
+  "generated_at": "2026-12-17T12:20:51.282395+00:00",
+  "sources": [
+    {
+      "name": "NYC 311 Service Requests",
+      "source_url": "https://data.cityofnewyork.us/Social-Services/311-Service-Requests-from-2010-to-Present/erm2-nwe9",
+      "api_url": "https://data.cityofnewyork.us/resource/erm2-nwe9.json?$select=unique_key,created_date,agency,agency_name,complaint_type,descriptor,incident_zip,borough,status,latitude,longitude&$limit=250&$order=created_date%20DESC",
+      "license": "NYC Open Data Public Domain / Open Government Terms (no API key needed for basic GET)",
+      "intended_use": "Civic complaint taxonomy alignment and classification experiments",
+      "local_data_dictionary": {
+        "present": true,
+        "extracted_files": [
+          "datasets\\raw\\nyc_311\\311_ServiceRequest_2020-present_DataDictionary_Updated_2025.xlsx"
+        ]
+      },
+      "status": "downloaded",
+      "files_saved": [
+        "datasets\\raw\\nyc_311\\311_ServiceRequest_2020-present_DataDictionary_Updated_2025.xlsx",
+        "datasets\\raw\\nyc_311\\nyc_311_sample_250.json"
+      ],
+      "http_status": 200,
+      "records_downloaded": 250
+    },
+    {
+      "name": "AI4Bharat IndicLID",
+      "source_url": "https://github.com/AI4Bharat/IndicLID",
+      "license": "MIT License",
+      "intended_use": "Language identification reference (native + romanized Indic text across 22 Indian languages)",
+      "status": "downloaded_metadata_and_docs",
+      "files_saved": [
+        "datasets\\raw\\indiclid\\README.md",
+        "datasets\\raw\\indiclid\\repo_metadata.json"
+      ],
+      "branch_detected": "master"
+    },
+    {
+      "name": "AI4Bharat IndicXlit",
+      "source_url": "https://github.com/AI4Bharat/IndicXlit",
+      "license": "MIT License (code/models); Aksharantar dataset CC-BY / CC0",
+      "intended_use": "Roman-to-Indic transliteration reference (Aksharantar corpus)",
+      "status": "downloaded_metadata_and_docs",
+      "files_saved": [
+        "datasets\\raw\\indicxlit\\README.md",
+        "datasets\\raw\\indicxlit\\LICENSE",
+        "datasets\\raw\\indicxlit\\repo_metadata.json"
+      ],
+      "branch_detected": "master"
+    },
+    {
+      "name": "AI4Bharat Samanantar",
+      "source_url": "https://ai4bharat.iitm.ac.in/samanantar/",
+      "fallback_url": "https://indicnlp.ai4bharat.org/samanantar/",
+      "license": "CC0 1.0 Universal (AI4Bharat corpus packaging)",
+      "intended_use": "Multilingual parallel corpus reference for Tamil/Hindi/Telugu-English experiments (full dataset ~49.6M pairs is multi-GB; metadata inspected only)",
+      "status": "inspected_page_only",
+      "files_saved": [
+        "datasets\\raw\\samanantar\\samanantar_page_snapshot.html"
+      ],
+      "errors": [
+        "https://ai4bharat.iitm.ac.in/samanantar/: 404 Client Error: Not Found for url: https://ai4bharat.iitm.ac.in/samanantar/"
+      ],
+      "inspected_url": "https://indicnlp.ai4bharat.org/samanantar/",
+      "http_status": 200
+    },
+    {
+      "name": "India Open Government Data (data.gov.in)",
+      "source_url": "https://www.data.gov.in/",
+      "license": "Government Open Data License - India (GODL)",
+      "intended_use": "Indian public administration & civic reference metadata",
+      "api_key_configured": false,
+      "status": "inspected_requires_api_key_for_resource_queries",
+      "files_saved": [
+        "datasets\\raw\\data_gov_in\\portal_inspection.json"
+      ],
+      "http_status": 200
+    }
+  ]
+}

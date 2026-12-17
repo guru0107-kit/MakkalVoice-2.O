@@ -1,0 +1,9 @@
+{
+  "full_name": "AI4Bharat/IndicXlit",
+  "description": "Transliteration models for 21 Indic languages",
+  "license": "MIT",
+  "default_branch": "master",
+  "stargazers_count": 149,
+  "html_url": "https://github.com/AI4Bharat/IndicXlit",
+  "note": "Model weights and full benchmarks are hosted externally (see README.md); not downloaded in full to avoid multi-GB downloads."
+}

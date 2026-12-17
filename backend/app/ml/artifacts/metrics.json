@@ -1,0 +1,157 @@
+{
+  "trained_at": "2026-12-17T12:22:41.189229+00:00",
+  "dataset_info": {
+    "source": "Synthetic civic grievance dataset (Makkal Voice 2.0)",
+    "train_samples": 468,
+    "test_samples": 132,
+    "split_method": "GroupShuffleSplit on duplicate_group_id",
+    "duplicate_group_leakage": 0
+  },
+  "department_classifier": {
+    "model_type": "Word(1-2) + CharWB(3-5) TF-IDF + LogisticRegression",
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "per_class": {
+      "Electricity": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 21
+      },
+      "Police and Public Safety": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 21
+      },
+      "Public Health": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 16
+      },
+      "Roads and Infrastructure": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 23
+      },
+      "Sanitation": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 22
+      },
+      "Water Supply": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 29
+      }
+    },
+    "by_language": {
+      "en": {
+        "samples": 102,
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "hi": {
+        "samples": 4,
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "ta": {
+        "samples": 11,
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "ta-en": {
+        "samples": 9,
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "te": {
+        "samples": 6,
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      }
+    }
+  },
+  "urgency_classifier": {
+    "model_type": "Word(1-2) + CharWB(3-5) TF-IDF + LogisticRegression",
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "per_class": {
+      "Emergency": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 30
+      },
+      "High": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 34
+      },
+      "Low": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 26
+      },
+      "Medium": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 42
+      }
+    },
+    "by_language": {
+      "en": {
+        "samples": 102,
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "hi": {
+        "samples": 4,
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "ta": {
+        "samples": 11,
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "ta-en": {
+        "samples": 9,
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "te": {
+        "samples": 6,
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      }
+    }
+  },
+  "duplicate_detector": {
+    "model_type": "TF-IDF Char-Ngram Cosine Similarity (Prototype)",
+    "threshold": 0.28,
+    "positive_pairs_evaluated": 60,
+    "negative_pairs_evaluated": 60,
+    "accuracy": 0.8583,
+    "precision": 1.0,
+    "recall": 0.7167,
+    "f1_score": 0.835,
+    "mean_positive_similarity": 0.3291,
+    "mean_negative_similarity": 0.0498,
+    "note": "Evaluated on synthetic duplicate_pairs.csv + cross-topic negative pairs."
+  },
+  "limitations": [
+    "Trained on synthetic complaints (600 samples across 6 departments and 5 language varieties).",
+    "Synthetic complaints are derived from structured civic scenario templates; high test scores reflect template consistency rather than real-world municipal accuracy.",
+    "Cross-lingual duplicate detection (e.g., pure Tamil script vs English) relies on keyword normalization and character n-grams; full multilingual sentence embeddings are recommended for production.",
+    "Real-world municipal deployment requires fine-tuning on verified local grievance archives."
+  ]
+}

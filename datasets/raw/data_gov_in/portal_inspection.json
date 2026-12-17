@@ -1,0 +1,9 @@
+{
+  "url": "https://www.data.gov.in/",
+  "http_status": 200,
+  "license": "Government Open Data License - India (GODL)",
+  "requires_api_key_for_resource_apis": true,
+  "api_key_present": false,
+  "note": "Portal is reachable; programmatic resource APIs (https://api.data.gov.in/resource/{id}) require free user registration and an API key. Set DATA_GOV_IN_API_KEY in backend/.env to query specific resources.",
+  "html_title_found": true
+}

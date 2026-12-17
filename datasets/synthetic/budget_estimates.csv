@@ -1,0 +1,50 @@
+estimate_id,department,urgency,issue_archetype,secondary_department,min_cost_inr,max_cost_inr,avg_estimated_cost_inr,is_synthetic_estimate
+EST-WAT-EME-1,Water Supply,Emergency,Main drinking water pipeline burst flooding Main Road,Roads and Infrastructure,45000,140000,92500,True
+EST-WAT-EME-2,Water Supply,Emergency,Sewage mixing with drinking water tap supply in Ward,Public Health,30000,95000,62500,True
+EST-WAT-EME-3,Water Supply,Emergency,Overhead water tank valve rupture near Main Road,None,55000,160000,107500,True
+EST-WAT-HIG-1,Water Supply,High,Water pipe leak eroding road near Main Road,Roads and Infrastructure,18000,52000,35000,True
+EST-WAT-HIG-2,Water Supply,High,No municipal water supply for 5 days in Ward,None,12000,38000,25000,True
+EST-WAT-MED-1,Water Supply,Medium,Low water pressure in morning hours on Main Road,None,6000,18000,12000,True
+EST-WAT-MED-2,Water Supply,Medium,Damaged public handpump and leaking tap at Main Road,None,3500,9500,6500,True
+EST-WAT-LOW-1,Water Supply,Low,Request to clean public water sump cover near Main Road,None,2000,6000,4000,True
+EST-WAT-LOW-2,Water Supply,Low,Water meter box lid missing outside Main Road,None,1500,4000,2750,True
+EST-ROA-EME-1,Roads and Infrastructure,Emergency,Road cave-in and deep sinkhole on Main Road,Police and Public Safety,90000,250000,170000,True
+EST-ROA-EME-2,Roads and Infrastructure,Emergency,Bridge railing collapsed over canal at Main Road,Police and Public Safety,75000,190000,132500,True
+EST-ROA-HIG-1,Roads and Infrastructure,High,Huge potholes causing bike accidents on Main Road,Water Supply,28000,80000,54000,True
+EST-ROA-HIG-2,Roads and Infrastructure,High,Stormwater drain slab broken on main road in Ward,Sanitation,20000,55000,37500,True
+EST-ROA-MED-1,Roads and Infrastructure,Medium,Uneven footpath tiles along Main Road,None,10000,28000,19000,True
+EST-ROA-MED-2,Roads and Infrastructure,Medium,Faded speed breaker markings near Main Road school,Police and Public Safety,4500,12000,8250,True
+EST-ROA-LOW-1,Roads and Infrastructure,Low,Request for street name signboard on Main Road,None,2500,7000,4750,True
+EST-ROA-LOW-2,Roads and Infrastructure,Low,Minor kerbstone chipping near Main Road park,None,2000,5500,3750,True
+EST-ELE-EME-1,Electricity,Emergency,Live snapped electric wire sparking on Main Road,Police and Public Safety,25000,75000,50000,True
+EST-ELE-EME-2,Electricity,Emergency,Transformer catching fire and smoking in Ward,Police and Public Safety,85000,220000,152500,True
+EST-ELE-HIG-1,Electricity,High,Leaning electric pole about to fall on Main Road,Roads and Infrastructure,32000,85000,58500,True
+EST-ELE-HIG-2,Electricity,High,Frequent power outage and voltage fluctuation in Ward,Public Health,18000,50000,34000,True
+EST-ELE-MED-1,Electricity,Medium,Five streetlights not working on Main Road,Police and Public Safety,7000,19000,13000,True
+EST-ELE-MED-2,Electricity,Medium,Open junction box cover on footpath at Main Road,None,5000,14000,9500,True
+EST-ELE-LOW-1,Electricity,Low,Tree branches touching low service wire on Main Road,None,2500,7500,5000,True
+EST-ELE-LOW-2,Electricity,Low,Flickering single streetlight at Main Road corner,None,1800,4500,3150,True
+EST-SAN-EME-1,Sanitation,Emergency,Raw sewage overflowing into houses on Main Road,Public Health,35000,95000,65000,True
+EST-SAN-EME-2,Sanitation,Emergency,Medical and chemical waste dumped illegally near Main Road,Public Health,25000,70000,47500,True
+EST-SAN-HIG-1,Sanitation,High,Overflowing garbage bin rotting for 6 days on Main Road,Public Health,12000,32000,22000,True
+EST-SAN-HIG-2,Sanitation,High,Choked stormwater canal emitting foul odor in Ward,Water Supply,18000,48000,33000,True
+EST-SAN-MED-1,Sanitation,Medium,Door-to-door waste collection irregular on Main Road,None,4000,12000,8000,True
+EST-SAN-MED-2,Sanitation,Medium,Public toilet tap and flush broken near Main Road,Water Supply,6500,18000,12250,True
+EST-SAN-LOW-1,Sanitation,Low,Request extra dry-waste bin near Main Road park,None,2500,6000,4250,True
+EST-SAN-LOW-2,Sanitation,Low,Dry leaves pile waiting pickup on Main Road,None,1500,4000,2750,True
+EST-PUB-EME-1,Public Health,Emergency,Suspected dengue outbreak and stagnant water in Ward,Sanitation,40000,120000,80000,True
+EST-PUB-EME-2,Public Health,Emergency,Dead animal carcass decomposing near drinking well on Main Road,Sanitation,15000,40000,27500,True
+EST-PUB-HIG-1,Public Health,High,Heavy mosquito menace around Main Road school,Sanitation,14000,38000,26000,True
+EST-PUB-HIG-2,Public Health,High,Spoiled food and unhygienic meat stall near Main Road,Police and Public Safety,10000,28000,19000,True
+EST-PUB-MED-1,Public Health,Medium,Primary health clinic short of rabies vaccines in Ward,None,15000,35000,25000,True
+EST-PUB-MED-2,Public Health,Medium,Stray dog bite incidents increasing on Main Road,None,9000,24000,16500,True
+EST-PUB-LOW-1,Public Health,Low,Request health awareness camp on Main Road,None,5000,14000,9500,True
+EST-PUB-LOW-2,Public Health,Low,Mosquito fogging schedule notice needed in Ward,None,1000,3000,2000,True
+EST-POL-EME-1,Police and Public Safety,Emergency,Hit-and-run accident hazard and broken barrier at Main Road,Roads and Infrastructure,30000,90000,60000,True
+EST-POL-EME-2,Police and Public Safety,Emergency,Armed chain snatching and street violence near Main Road,Electricity,20000,60000,40000,True
+EST-POL-HIG-1,Police and Public Safety,High,Illegal liquor sale and late night nuisance on Main Road,None,12000,30000,21000,True
+EST-POL-HIG-2,Police and Public Safety,High,Traffic signal malfunctioning at busy Main Road crossroad,Electricity,18000,45000,31500,True
+EST-POL-MED-1,Police and Public Safety,Medium,Illegal parking blocking fire exit lane on Main Road,Roads and Infrastructure,4500,14000,9250,True
+EST-POL-MED-2,Police and Public Safety,Medium,Non-functional CCTV camera at Main Road bus stop,Electricity,8000,22000,15000,True
+EST-POL-LOW-1,Police and Public Safety,Low,Loudspeaker noise past 10 PM near Main Road,None,1500,4000,2750,True
+EST-POL-LOW-2,Police and Public Safety,Low,Request reflective cones near Main Road school gate,Roads and Infrastructure,3000,8000,5500,True

@@ -1,0 +1,43 @@
+worker_id,worker_name,department,ward,day_index,complaints_assigned,complaints_closed,avg_closure_minutes,photo_evidence_rate,is_synthetic_demo
+W-101,Arun Kumar,Water Supply,Ward 1 - Adyar North,1,4,3,90,0.89,True
+W-101,Arun Kumar,Water Supply,Ward 1 - Adyar North,2,6,5,102,0.81,True
+W-101,Arun Kumar,Water Supply,Ward 1 - Adyar North,3,4,4,114,0.89,True
+W-101,Arun Kumar,Water Supply,Ward 1 - Adyar North,4,4,2,173,0.79,True
+W-101,Arun Kumar,Water Supply,Ward 1 - Adyar North,5,7,6,56,0.77,True
+W-101,Arun Kumar,Water Supply,Ward 1 - Adyar North,6,6,5,117,0.83,True
+W-101,Arun Kumar,Water Supply,Ward 1 - Adyar North,7,6,6,161,0.84,True
+W-102,Priya Sundaram,Roads and Infrastructure,Ward 2 - Anna Nagar West,1,6,4,189,0.93,True
+W-102,Priya Sundaram,Roads and Infrastructure,Ward 2 - Anna Nagar West,2,6,3,163,0.9,True
+W-102,Priya Sundaram,Roads and Infrastructure,Ward 2 - Anna Nagar West,3,8,5,95,0.94,True
+W-102,Priya Sundaram,Roads and Infrastructure,Ward 2 - Anna Nagar West,4,4,3,83,0.98,True
+W-102,Priya Sundaram,Roads and Infrastructure,Ward 2 - Anna Nagar West,5,8,2,104,0.84,True
+W-102,Priya Sundaram,Roads and Infrastructure,Ward 2 - Anna Nagar West,6,4,2,130,0.94,True
+W-102,Priya Sundaram,Roads and Infrastructure,Ward 2 - Anna Nagar West,7,5,5,123,0.8,True
+W-103,Karthik Raja,Electricity,Ward 3 - Mylapore East,1,7,3,152,0.99,True
+W-103,Karthik Raja,Electricity,Ward 3 - Mylapore East,2,4,3,116,0.76,True
+W-103,Karthik Raja,Electricity,Ward 3 - Mylapore East,3,7,3,178,0.93,True
+W-103,Karthik Raja,Electricity,Ward 3 - Mylapore East,4,4,4,162,0.9,True
+W-103,Karthik Raja,Electricity,Ward 3 - Mylapore East,5,7,6,79,0.77,True
+W-103,Karthik Raja,Electricity,Ward 3 - Mylapore East,6,7,6,60,0.92,True
+W-103,Karthik Raja,Electricity,Ward 3 - Mylapore East,7,6,3,105,0.82,True
+W-104,Meena Devi,Sanitation,Ward 4 - Tambaram Central,1,6,4,145,0.83,True
+W-104,Meena Devi,Sanitation,Ward 4 - Tambaram Central,2,4,4,104,0.99,True
+W-104,Meena Devi,Sanitation,Ward 4 - Tambaram Central,3,4,3,194,0.79,True
+W-104,Meena Devi,Sanitation,Ward 4 - Tambaram Central,4,7,3,160,0.83,True
+W-104,Meena Devi,Sanitation,Ward 4 - Tambaram Central,5,6,2,182,0.99,True
+W-104,Meena Devi,Sanitation,Ward 4 - Tambaram Central,6,26,26,7,0.18,True
+W-104,Meena Devi,Sanitation,Ward 4 - Tambaram Central,7,7,5,123,0.82,True
+W-105,Suresh Babu,Public Health,Ward 5 - Velachery South,1,5,2,68,0.95,True
+W-105,Suresh Babu,Public Health,Ward 5 - Velachery South,2,4,4,199,0.8,True
+W-105,Suresh Babu,Public Health,Ward 5 - Velachery South,3,4,4,82,0.93,True
+W-105,Suresh Babu,Public Health,Ward 5 - Velachery South,4,8,4,146,0.76,True
+W-105,Suresh Babu,Public Health,Ward 5 - Velachery South,5,5,4,111,0.76,True
+W-105,Suresh Babu,Public Health,Ward 5 - Velachery South,6,8,5,160,0.94,True
+W-105,Suresh Babu,Public Health,Ward 5 - Velachery South,7,7,3,69,0.78,True
+W-106,Lakshmi Narayanan,Police and Public Safety,Ward 6 - T. Nagar Market,1,4,3,76,0.77,True
+W-106,Lakshmi Narayanan,Police and Public Safety,Ward 6 - T. Nagar Market,2,5,3,78,0.96,True
+W-106,Lakshmi Narayanan,Police and Public Safety,Ward 6 - T. Nagar Market,3,4,4,220,0.9,True
+W-106,Lakshmi Narayanan,Police and Public Safety,Ward 6 - T. Nagar Market,4,4,4,64,1.0,True
+W-106,Lakshmi Narayanan,Police and Public Safety,Ward 6 - T. Nagar Market,5,7,3,210,0.95,True
+W-106,Lakshmi Narayanan,Police and Public Safety,Ward 6 - T. Nagar Market,6,4,2,129,0.76,True
+W-106,Lakshmi Narayanan,Police and Public Safety,Ward 6 - T. Nagar Market,7,5,5,57,0.98,True
